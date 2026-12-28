@@ -1,0 +1,36 @@
+@import "tailwindcss";
+:root{--bg:#f7f9fb;--fg:#12233d;--mute:#52627a;--line:#d5dde8;--ac:#0b7a75}
+:root.dark{--bg:#0e1a2e;--fg:#e8eef7;--mute:#9fb0c8;--line:#263751;--ac:#4fd1c5}
+body{background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif;line-height:1.65}
+h1,h2,h3{line-height:1.2;font-weight:700}
+h2{font-size:1.5rem;margin-bottom:1rem}
+section{padding:2.5rem 0;border-top:1px solid var(--line)}
+a{color:var(--ac)}
+.btn{display:inline-block;border:1px solid var(--ac);border-radius:6px;padding:.45rem 1rem;cursor:pointer}
+.solid{background:var(--ac);color:var(--bg)}
+.mute{color:var(--mute)}
+input,textarea{width:100%;border:1px solid var(--line);border-radius:6px;padding:.5rem;background:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}.btn:hover{filter:brightness(1.15)}
+body{overflow-wrap:anywhere}
+.kursor{animation:kedip 1s steps(1) infinite}
+@keyframes kedip{50%{opacity:0}}
+.jalan{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:.6rem 0}
+.jalan>div{display:inline-flex;animation:geser 25s linear infinite}
+.jalan span{padding-right:2rem}
+.jalan:hover>div{animation-play-state:paused}
+@keyframes geser{to{transform:translateX(-50%)}}
+nav{flex-wrap:wrap}
+.btn{min-height:44px}
+@media(max-width:639px){section{padding:1.75rem 0}}
+@media(prefers-reduced-motion:reduce){.kursor,.jalan>div{animation:none}.jalan{white-space:normal}.jalan span+span{display:none}}
+:root{--bg:#f6f3fc;--fg:#1d1535;--mute:#5d527a;--line:#d9d0ee;--ac:#6b46c1}
+:root.dark{--bg:#14102a;--fg:#f1ecfb;--mute:#b6abd4;--line:#382c60;--ac:#b197fc}
+.potret{width:min(280px,65%);align-self:center;border-radius:999px 999px 12px 12px;background:#4a3572;animation:apung 5s ease-in-out infinite}
+@keyframes apung{50%{transform:translateY(-12px)}}
+.kartu{border-bottom:1px solid var(--line);padding-bottom:1rem}
+.bingkai{display:block;aspect-ratio:16/10;overflow:hidden;border-radius:8px;margin-bottom:.75rem;background:#fff}
+.bingkai img{width:100%;height:100%;object-fit:cover;object-position:top;transition:object-position 5s linear,transform .5s}
+.bingkai:hover img,.bingkai:focus-visible img{object-position:bottom;transform:scale(1.06)}
+@supports (animation-timeline:view()){section h2{animation:masuk linear both;animation-timeline:view();animation-range:entry 0% entry 100%}}
+@keyframes masuk{from{opacity:0;transform:translateX(-40px)}}
+@media(prefers-reduced-motion:reduce){.potret,section h2{animation:none}.bingkai img{transition:none}}
