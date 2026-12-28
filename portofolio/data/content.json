@@ -1,0 +1,6 @@
+{"profil":{"nama":"[Nama Lengkap]","headline":"Data Analyst, Data Annotator, Machine Learning & AI","ringkasan":"[2-3 kalimat tentang latar belakang dan tujuan karier]","lokasi":"[Kota, remote/hybrid/onsite]","email":"email@contoh.com","linkedin":"https://linkedin.com/in/username","github":"https://github.com/username","foto":"","cv":"/cv.pdf"},
+"keahlian":[{"bidang":"Data Analyst","daftar":"Excel, SQL, Python, Power BI, Tableau"},{"bidang":"Data Annotator","daftar":"Label Studio, CVAT, bounding box, segmentasi, labeling teks"},{"bidang":"Machine Learning & AI","daftar":"scikit-learn, TensorFlow, prompt engineering"}],
+"proyek":[{"slug":"proyek-1","judul":"[Judul proyek]","kategori":"Data Analyst","masalah":"[Masalah]","data":"[Sumber data]","proses":"[Langkah pengerjaan]","tools":"[Tools]","hasil":"[Hasil nyata]","tautan":"","gambar":""}],
+"pengalaman":[{"judul":"[Posisi]","instansi":"[Instansi]","periode":"[Periode]","detail":"[Pencapaian]"}],
+"pendidikan":[{"judul":"[Jurusan]","instansi":"[Kampus/Sekolah]","periode":"[Periode]","detail":""}],
+"sertifikat":[{"nama":"[Nama sertifikat]","penerbit":"[Penerbit]","tautan":""}]}
